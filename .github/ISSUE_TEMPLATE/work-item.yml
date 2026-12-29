@@ -1,0 +1,52 @@
+name: Software work item
+description: Define a change with measurable outcomes and delivery controls.
+title: "[Work]: "
+labels: ["work-item"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: User outcome
+      description: What user or operational problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use observable, testable statements.
+      placeholder: |
+        - Given X, when Y, then Z
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Included and explicitly excluded behavior.
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk level
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and data impact
+      description: Authentication, authorization, privacy, secrets or supply-chain impact.
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback condition
+      description: How should the team detect failure and return to the previous state?
+    validations:
+      required: true
